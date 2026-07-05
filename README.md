@@ -17,6 +17,7 @@ The main changes include:
 - computation of continual learning metrics, including average accuracy, forgetting, and the Stability--Plasticity Balance (SPB) score.
 
 ## Repository Structure
+```text
 .
 ├── configs/
 │   ├── cifar100_dualprompt.py      # Configuration for CIFAR-100 DualPrompt experiments
@@ -55,7 +56,7 @@ The main changes include:
 ├── README.md                       # README for GPA repository
 ├── LICENSE                         # Apache-2.0 license
 └── NOTICE.txt                      # Attribution and modification notice
-
+```
 
 ## Environment
 The code was developed and tested with the following environment:
@@ -76,6 +77,7 @@ CRC-HE-VAL-7K
 
 After downloading, organize the dataset path as required by nct_datasets.py, and pass the dataset root to --data-path
 
+```text
 /path/to/dataset/
 ├── NCT-CRC-HE-100K/
 │   ├── ADI/
@@ -97,7 +99,7 @@ After downloading, organize the dataset path as required by nct_datasets.py, and
     ├── NORM/
     ├── STR/
     └── TUM/
-
+```
 ## Dataset-Level Normalization
 
 For colorectal histopathology experiments, we apply dataset-level normalization
